@@ -2,7 +2,7 @@
 ecdf_one_genome.py
 ------------------
 Relative gene expression for ONE genome from JGI RNA-seq data.
-Follows the workflow suggested by Roxanne:
+Workflow:
 
   1. Read tpm_counts.txt (genes = rows, samples = columns).
   2. Use asm_notes.txt to find the CONTROL samples (fungus grown alone);
@@ -19,9 +19,14 @@ Folder layout (one folder per genome, named by its JGI ID):
   data/Xylcub1/asm_notes.txt
   data/Xylcub1/replicate_analysis.txt
 
-Run it with:
-  python3 ecdf_one_genome.py              -> uses the GENOME setting below
-  python3 ecdf_one_genome.py Whamic1      -> runs another genome, same script
+Requirements: Python 3 with pandas and SciPy >= 1.11 (for scipy.stats.ecdf).
+
+Run it from the folder that contains data/ :
+  python ecdf_one_genome.py               -> uses the GENOME setting below (Xylcub1)
+  python ecdf_one_genome.py Bisme1        -> runs another genome with the same script
+
+Output: results/<JGI ID>/<JGI ID>_expression_ecdf.tsv, plus a log printed to the screen
+(or to the SLURM .out file when run as a job).
 """
 
 import sys
@@ -35,7 +40,7 @@ from scipy import stats
 # ---------------------------------------------------------------------------
 GENOME = "Xylcub1"                 # JGI ID (Xylcub1 = Xylaria flabelliformis NC1011)
 
-# Roxanne: "start with one replicate and then apply the same script to the others".
+# Tip: start with one replicate to test, then run all replicates.
 # True  -> only the first control replicate is analysed (good for a first test)
 # False -> all control replicates are analysed
 ONLY_FIRST_REPLICATE = False
