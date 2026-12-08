@@ -73,7 +73,7 @@ On Kamiak, the Python environment used by **Jupyter on Open OnDemand** worked wi
 ### Get the code
 
 ```bash
-git clone https://github.com/<your-username>/nc1011-expression-ecdf.git
+git clone https://github.com/aalok.mishraru-svg/nc1011-expression-ecdf.git
 cd nc1011-expression-ecdf
 ```
 
