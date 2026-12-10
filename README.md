@@ -219,11 +219,20 @@ A tab-separated table (opens in Excel) with **one row per gene** (12,391 rows), 
 
 First rows:
 
-| GeneID | mean_ECDF | sd_ECDF |
-|---|---|---|
-| jgi.p\|Xylcub1\|435283 | 0.99997 | 0.00005 |
-| jgi.p\|Xylcub1\|86 | 0.99995 | 0.00005 |
-| jgi.p\|Xylcub1\|480427 | 0.99984 | 0.00000 |
+**Top 10 most highly expressed genes in NC1011** (from the results table; TPM rounded):
+
+| Rank | GeneID | HWNHS TPM | HWNHT TPM | HWNHU TPM | mean_ECDF | sd_ECDF |
+|---|---|---|---|---|---|---|
+| 1 | jgi.p\|Xylcub1\|435283 | 42,687 | 41,840 | 18,536 | 1.0000 | 0.0000 |
+| 2 | jgi.p\|Xylcub1\|86 | 23,137 | 26,094 | 26,492 | 0.9999 | 0.0000 |
+| 3 | jgi.p\|Xylcub1\|480427 | 13,030 | 15,338 | 13,195 | 0.9998 | 0.0000 |
+| 4 | jgi.p\|Xylcub1\|9481 | 7,854 | 7,460 | 6,933 | 0.9997 | 0.0002 |
+| 5 | jgi.p\|Xylcub1\|99568 | 8,057 | 6,131 | 4,728 | 0.9996 | 0.0000 |
+| 6 | jgi.p\|Xylcub1\|404443 | 6,131 | 5,040 | 3,890 | 0.9993 | 0.0002 |
+| 7 | jgi.p\|Xylcub1\|100678 | 4,382 | 4,353 | 4,200 | 0.9992 | 0.0003 |
+| 8 | jgi.p\|Xylcub1\|477530 | 9,166 | 4,323 | 2,892 | 0.9991 | 0.0007 |
+| 9 | jgi.p\|Xylcub1\|52215 | 3,820 | 5,058 | 3,913 | 0.9991 | 0.0005 |
+| 10 | jgi.p\|Xylcub1\|485249 | 4,850 | 3,656 | 3,636 | 0.9990 | 0.0001 |
 
 ### 2. Job log: `ecdf_<jobID>.out`
 
