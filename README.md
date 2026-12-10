@@ -29,7 +29,7 @@ These scores are meant to be compared later with a measure of **codon optimizati
 | File | What it is |
 |---|---|
 | `README.md` | This guide |
-| `ecdf_one_genome.py` | The Python script that does the analysis (heavily commented) |
+| `ecdf_one_genome.py` | The Python script that does the analysis |
 | `run_ecdf.slurm` | Job script that runs the Python script on Kamiak with SLURM |
 | `ecdf_NC1011_Kamiak.ipynb` | Jupyter notebook showing the full run on Kamiak, step by step, with output |
 | `.gitignore` | Keeps data, results and logs out of the repository |
