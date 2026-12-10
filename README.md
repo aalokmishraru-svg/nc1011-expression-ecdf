@@ -217,7 +217,6 @@ A tab-separated table (opens in Excel) with **one row per gene** (12,391 rows), 
 | `mean_ECDF` | Average score across the 3 replicates |
 | `sd_ECDF` | Standard deviation of the score across replicates (small = consistent) |
 
-First rows:
 
 **Top 10 most highly expressed genes in NC1011** (from the results table; TPM rounded):
 
